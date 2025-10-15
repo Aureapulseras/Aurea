@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Áurea — Pulseras Artesanales</title>
+  <style>
+    /* Reset sencillo */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: sans-serif;
+      line-height: 1.5;
+      background: linear-gradient(to bottom, #fce7f3, #dbeafe, #fef9c3);
+      color: #374151;
+    }
+
+    header {
+      padding: 2rem 1rem;
+      text-align: center;
+      border-bottom: 2px solid #fde68a;
+      background: linear-gradient(to right, #fce7f3, #fef9c3, #dbeafe);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #facc15;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      color: #ec4899;
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .bg-light {
+      background-color: #fffef7;
+    }
+
+    .bg-gradient {
+      background: linear-gradient(to bottom, #fefce8, #fce7f3, #dbeafe);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 2rem auto;
+    }
+
+    .card {
+      background: linear-gradient(to bottom, white, #fef9c3);
+      border: 1px solid #fde68a;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #ca8a04;
+      margin-bottom: 0.75rem;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: #4b5563;
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .card .price {
+      color: #facc15;
+      font-weight: bold;
+    }
+
+    .button {
+      background-color: #facc15;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 0.75rem;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+      transition: background-color 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: #eab308;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 2rem auto;
+      text-align: left;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid #fde68a;
+      border-radius: 0.5rem;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      background: #fefce8;
+      color: #ca8a04;
+      border-top: 1px solid #fde68a;
+    }
+
+    a {
+      color: #facc15;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Áurea</h1>
+    <p>Pulseras tejidas 100% artesanales, originales y simples</p>
+  </header>
+
+  <section class="bg-gradient">
+    <h2 style="font-size: 2rem; color: #ca8a04;">Originales, delicadas y llenas de color ✨</h2>
+    <p style="max-width: 600px; margin: 1.5rem auto;">
+      Cada pulsera Áurea está tejida con amor y cuidado. Perfectas para cualquier ocasión, inspiradas en las épocas del año, festividades y emociones.
+    </p>
+  </section>
+
+  <section class="bg-light">
+    <h2 style="font-size: 1.8rem; color: #ca8a04;">Pulseras</h2>
+    <div class="cards">
+      <!-- Agregadas todas las colecciones -->
+      <div class="card">
+        <h3>Colección Primavera</h3>
+        <p>Pulseras tejidas inspiradas en Primavera. Colores representativos, hilos de alta calidad y diseños únicos.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección Verano</h3>
+        <p>Pulseras tejidas inspiradas en Verano. Colores representativos, hilos de alta calidad y diseños únicos.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección Otoño</h3>
+        <p>Pulseras tejidas inspiradas en Otoño. Colores representativos, hilos de alta calidad y diseños únicos.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección Invierno</h3>
+        <p>Pulseras tejidas inspiradas en Invierno. Tonos fríos, texturas acogedoras y diseños únicos.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección San Valentín</h3>
+        <p>Pulseras tejidas inspiradas en el amor. Colores románticos y diseños especiales para regalar.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección Halloween</h3>
+        <p>Pulseras tejidas inspiradas en Halloween. Colores oscuros, detalles espeluznantes pero bonitos.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección Navidad</h3>
+        <p>Pulseras tejidas inspiradas en Navidad. Colores festivos, detalles brillantes y espíritu navideño.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+      <div class="card">
+        <h3>Colección Regreso a Clases</h3>
+        <p>Pulseras tejidas inspiradas en el regreso a clases. Diseños juveniles y colores enérgicos.</p>
+        <p class="price">Desde $50 MXN hasta $150 MXN</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-gradient">
+    <h2 style="font-size: 1.8rem; color: #ca8a04;">Cursos Áurea</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Curso Básico</h3>
+        <p>Aprende a crear tus primeras pulseras tejidas. Incluye materiales y kit completo.</p>
+        <p style="color: #ec4899; font-weight: bold;">$150 MXN — Kit incluido</p>
+      </div>
+      <div class="card">
+        <h3>Talleres por Época</h3>
+        <p>Crea pulseras inspiradas en cada temporada o festividad. Colores temáticos y técnicas especiales.</p>
+        <p style="color: #ec4899; font-weight: bold;">$150 MXN — Kit incluido</p>
+      </div>
+    </div>
+    <p style="max-width: 600px; margin: 2rem auto; color: #374151;">
+      Los cursos pueden ser <strong style="color: #ca8a04;">individuales o grupales</strong> por Google Meet, personalizados y guiados por nosotras, las creadoras de Áurea 💫.
+    </p>
+  </section>
+
+  <section class="bg-light">
+    <h2 style="font-size: 1.8rem; color: #ca8a04;">Ofertas y Beneficios</h2>
+    <p>🛍️ Compras mayores a <strong style="color: #ca8a04;">$175 MXN</strong> → entrega gratis</p>
+    <p>🎁 Compras de <strong style="color: #ca8a04;">$200 MXN o más</strong> → entrega y kit gratis</p>
+    <p>💖 Descuento del <strong style="color: #ca8a04;">10%</strong> al tomar dos o más cursos</p>
+  </section>
+
+  <section class="bg-gradient">
+    <h2 style="font-size: 1.8rem; color: #ca8a04;">Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required />
+      <input type="email" placeholder="Tu correo" required />
+      <textarea placeholder="Tu mensaje" rows="4" required></textarea>
+      <button type="submit" class="button">Enviar</button>
+    </form>
+    <div style="margin-top: 2rem;">
+      <p>Síguenos en redes sociales:</p>
+      <p>Instagram: <a href="#">@aurea.pulseras</a></p>
+      <p>Correo: <a href="mailto:aurea.pulserasQRO@gmail.com">aurea.pulserasQRO@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Áurea. Pulseras tejidas con amor y brillo dorado 💕
+  </footer>
+
+</body>
+</html>
